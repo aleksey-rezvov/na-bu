@@ -4,10 +4,10 @@
   serialize="0" 
   tags="hittable,mortal,human,prey,peasant,player_unit,teleportable" >
   <_Transform 
-    position.x="-332.349" 
-    position.y="6515" 
+    position.x="-294.168" 
+    position.y="6519" 
     rotation="0" 
-    scale.x="-1" 
+    scale.x="1" 
     scale.y="1" >
   </_Transform>
   <AudioComponent 
@@ -454,8 +454,8 @@
     drop_items_on_death="0" 
     is_immune_to_kicks="0" 
     is_in_npc="0" 
-    mLatestItemOverlapInfoBoxPosition.x="449.286" 
-    mLatestItemOverlapInfoBoxPosition.y="93.689" 
+    mLatestItemOverlapInfoBoxPosition.x="320.857" 
+    mLatestItemOverlapInfoBoxPosition.y="57.5536" 
     only_pick_this_entity="0" 
     pick_up_any_item_buggy="0" >
   </ItemPickUpperComponent>
@@ -499,7 +499,7 @@
     limit_all_callbacks="0" 
     limit_how_many_times_per_frame="-1" 
     limit_to_every_n_frame="-1" 
-    mLastExecutionFrame="1231179" 
+    mLastExecutionFrame="1231808" 
     mModAppendsDone="1" 
     mTimesExecutedThisFrame="1" 
     remove_after_executed="0" 
@@ -997,8 +997,8 @@
     next_rect_animation="" 
     offset_animator_offset.x="0" 
     offset_animator_offset.y="0" 
-    offset_x="57.4445" 
-    offset_y="42.1964" 
+    offset_x="-45.4317" 
+    offset_y="40.5517" 
     rect_animation="" 
     smooth_filtering="0" 
     special_scale_x="1" 
@@ -1239,8 +1239,8 @@
     stain_shaken_drop_chance_multiplier="1" >
     <mData 
       reference_frame_h="19" 
-      reference_frame_materials="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFPAAAAAAFOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFPAAAAAAAAAAFPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFOAAAAAAAAAAAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
-      reference_frame_stains="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGIAAABJFAAAAAAAAGIAAAAICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFOAAABKGAAAAAAAAAAAAAAAAGBAAABJNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEJAAAAJKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEIAAAAJBAAAAAAAAAAAAAAAAAAAAAAAAAJAJAJBJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
+      reference_frame_materials="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFPAAAAAAAAAAFPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
+      reference_frame_stains="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGIAAAAICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFOAAABKGAAAAAAAAAAAAAAAAGBAAABJNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJAJAJBJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
       reference_frame_w="12" >
     </mData>
   </SpriteStainsComponent>
@@ -1258,7 +1258,7 @@
         0
       </primitive>
       <primitive>
-        0.115385
+        0.0576923
       </primitive>
       <primitive>
         0
@@ -1514,7 +1514,7 @@
         0
       </primitive>
       <primitive>
-        0.115385
+        0.0576923
       </primitive>
       <primitive>
         0
@@ -1936,8 +1936,8 @@
     limit_to_max_velocity="1" 
     liquid_death_threshold="0" 
     liquid_drag="1" 
-    mVelocity.x="0" 
-    mVelocity.y="0.097168" 
+    mVelocity.x="3.05176e-005" 
+    mVelocity.y="0" 
     mass="0.05" 
     terminal_velocity="1000" 
     updates_velocity="0" >
@@ -1955,11 +1955,11 @@
     serialize="1" 
     tags="player_arm_r" >
     <_Transform 
-      position.x="-329.349" 
-      position.y="6510" 
-      rotation="-2.752" 
+      position.x="-297.168" 
+      position.y="6514" 
+      rotation="-0.367215" 
       scale.x="1" 
-      scale.y="-1" >
+      scale.y="1" >
     </_Transform>
     <HotspotComponent 
       _enabled="1" 
@@ -2022,10 +2022,10 @@
     serialize="1" 
     tags="" >
     <_Transform 
-      position.x="-331.349" 
-      position.y="6508" 
+      position.x="-295.168" 
+      position.y="6512" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <InheritTransformComponent 
@@ -2055,17 +2055,17 @@
       cloth_color_edge="ff9a6f9b" 
       cloth_sprite_z_index="0.7" 
       collide_with_cells="1" 
-      colors="HJAAAAKBHJAAAAKBHJAAAAKBHJAAAAKBHJAAAAKBHJAAAAKBAAAAAADFBIAAAAEKBIAAAAEKCCAAAAFDAAAAAAAADIAAAAELEMAAAAGGFCAAAAHAFAAAAAHAEEAAAAGFBMAAAAEABEAAAADFANAAAACFAAAAAAAAAAAAAAAABNAAAACICNAAAADPDEAAAAEKDDAAAAEMCLAAAAEFBLAAAADEBBAAAACHAJAAAABHAAAAAAAAAAAAAAAAAPAAAABHBKAAAACHCAAAAADACAAAAADDBMAAAADABEAAAACHANAAAABOAHAAAABCAAAAAAAAAAAAAAAAAIAAAAANAPAAAABIBDAAAABPBEAAAACCBCAAAACBAOAAAABNAKAAAABJAHAAAABDAAAAAAAAAAAAAAAAAEAAAAAHAIAAAAAOALAAAABDAMAAAABGALAAAABHAJAAAABGAJAAAABHANAAAACCCCAAAAFDAAAAAAAAACAAAAAEAEAAAAAIAFAAAAAMAGAAAAAOAGAAAAAPAFAAAAAOAEAAAAAOAEAAAAANAAAAAAAAAAAAAAAAAAAAAAACABAAAAAFACAAAAAHACAAAAAIACAAAAAJACAAAAAIABAAAAAHABAAAAAFAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAEAAAAAAAFAAAAAAAFAAAAAAAFAAAAAAAEAAAAAAADAAAAAAACAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAEAAAAAAAEAAAAAAADAAAAAAADAAAAAAACAAAAAAABAAAAAAAAAAAAAAAAANAAAABBADAAAAAIAAAAAAAFAAAAAAAEAAAAAAADAAAAAAACAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAHAAAAAAAFAAAAAAADAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFAAAAAABHAAAAAAALAAAAAAAGABAAAAAEAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFAAAAAABFAAAAAAAJABAAAAAFAEAAAAAHABAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANAAAABBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
+      colors="HJAAAAKBHJAAAAKBHJAAAAKBHJAAAAKBHJAAAAKBHJAAAAKBAAAAAADFBIAAAAEKBIAAAAEKCCAAAAFDAAAAAAAADIAAAAELELAAAAGGFBAAAAHAEPAAAAHAEDAAAAGFBMAAAAEABEAAAADFANAAAACFAAAAAAAAAAAAAAAABNAAAACICNAAAADPDDAAAAEKDCAAAAEMCKAAAAEEBKAAAADEBBAAAACHAJAAAABHAAAAAAAAAAAAAAAAAPAAAABHBKAAAACHBPAAAADABPAAAADCBLAAAACOBDAAAACGANAAAABNAHAAAABBAAAAAAAAAAAAAAAAAIAAAAANAOAAAABHBCAAAABOBDAAAACABBAAAABPANAAAABMAKAAAABIAHAAAABCAAAAAAAAAAAAAAAAAEAAAAAHAHAAAAANAJAAAABCAKAAAABEAKAAAABFAJAAAABFAJAAAABHANAAAACCCCAAAAFDAAAAAAAAABAAAAAEADAAAAAHAEAAAAAKAFAAAAAMAFAAAAANAFAAAAANAEAAAAAOAEAAAAANAAAAAAAAAAAAAAAAAAAAAAACABAAAAAEABAAAAAGACAAAAAHACAAAAAHACAAAAAHABAAAAAHABAAAAAFAAAAAAAAAAAAAAAAAAAAAAACAAAAAAADAAAAAAAEAAAAAAAEAAAAAAAEAAAAAAADAAAAAAADAAAAAAACAAAAAAAAAAAAAAAAAAAAAAADAAAAAAADAAAAAAADAAAAAAACAAAAAAACAAAAAAABAAAAAAABAAAAAAAAAAAAAAAAANAAAABBADAAAAAHAAAAAAAEAAAAAAADAAAAAAACAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAFAAAAAAADAAAAAAACAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFAAAAAABCAAAAAAAHAAAAAAAEABAAAAADAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAADABAAAAADAEAAAAAGABAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANAAAABBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
       constrain_stretching="1" 
       follow_entity_transform="1" 
       gets_entity_velocity_coeff="0" 
       liquid_damping="0.7" 
       m_is_culled_previous="0" 
-      m_position_previous.x="-331.349" 
-      m_position_previous.y="6508" 
+      m_position_previous.x="-295.168" 
+      m_position_previous.y="6512" 
       mass_max="0.2" 
       mass_min="0.1" 
-      materials="blood,blood,blood,blood,blood,blood,magic_liquid_protection_all,blood,blood,blood,,,,,,,,,,,,,,,blood_fading,,,,,,,blood_fading,,blood_fading,,,,,,,,,,,blood_fading,,,,,,,blood_fading,,,blood_fading,,blood,,blood,blood,,,blood,,blood_fading,,,,,,,,,,,,,blood,,,,,,,blood,,,,blood,,,blood_fading,,,,,,,,,blood_fading,blood_fading,water,,water,blood_fading,,,,,,water,water,,,,,,,,water,water,water,,,,,,blood,,water,blood_fading,water,blood_fading,,blood_fading,,,,,,,,,blood_fading,,,,,,,,,,,,,,,," 
+      materials="blood,blood,blood,blood,blood,blood,magic_liquid_protection_all,blood,blood,blood,,,,,,,,,,,,,,,blood_fading,,,,,,,blood_fading,,blood_fading,,,,,,,,,,,blood_fading,,,,,,,blood_fading,,,,,blood,,blood,blood,,,blood,,blood_fading,,,,,,,,,,,,,blood,,,,,,,,,,,blood,,,blood_fading,,,,,,,,,blood_fading,blood_fading,water,,water,blood_fading,,,,,,water,water,,,,,,,,water,water,water,,,,,,blood,,,blood_fading,,,,blood_fading,,,,,,,,,blood_fading,,,,,,,,,,,,,,,," 
       num_links="300" 
       num_points="150" 
       pixelate_sprite_transforms="1" 
@@ -2087,10 +2087,10 @@
     serialize="1" 
     tags="no_heal_in_meat_biome" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <BiomeTrackerComponent 
@@ -2158,7 +2158,7 @@
       limit_all_callbacks="0" 
       limit_how_many_times_per_frame="-1" 
       limit_to_every_n_frame="-1" 
-      mLastExecutionFrame="1230620" 
+      mLastExecutionFrame="1231249" 
       mModAppendsDone="0" 
       mTimesExecutedThisFrame="1" 
       remove_after_executed="0" 
@@ -2277,11 +2277,11 @@
       serialize="1" 
       tags="teleportable_NOT,item,wand" >
       <_Transform 
-        position.x="-333.929" 
-        position.y="6509.9" 
-        rotation="-2.58503" 
+        position.x="-292.575" 
+        position.y="6513.99" 
+        rotation="-0.524593" 
         scale.x="1" 
-        scale.y="-1" >
+        scale.y="1" >
       </_Transform>
       <AbilityComponent 
         _enabled="0" 
@@ -2302,13 +2302,13 @@
         item_recoil_offset_coeff="1" 
         item_recoil_recovery_speed="15" 
         item_recoil_rotation_coeff="5" 
-        mCastDelayStartFrame="1225232" 
+        mCastDelayStartFrame="1231736" 
         mChargeCount="0" 
         mIsInitialized="1" 
-        mNextFrameUsable="1225262" 
+        mNextFrameUsable="1231766" 
         mReloadFramesLeft="10" 
         mReloadNextFrameUsable="1221897" 
-        mana="450" 
+        mana="259.146" 
         mana_charge_speed="161" 
         mana_max="450" 
         max_amount_in_inventory="1" 
@@ -2323,7 +2323,7 @@
         slot_consumption_function="_get_gun_slot_durability_default" 
         sprite_file="data/items_gfx/wands/wand_0860.png" 
         stat_times_player_has_edited="82" 
-        stat_times_player_has_shot="462" 
+        stat_times_player_has_shot="474" 
         swim_propel_amount="0" 
         throw_as_item="0" 
         ui_name="Rapid bolt wand" 
@@ -2533,7 +2533,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1164982" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -2543,8 +2543,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-333.929" 
-        spawn_pos.y="6509.9" 
+        spawn_pos.x="-292.575" 
+        spawn_pos.y="6513.99" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -2797,7 +2797,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -2847,7 +2847,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -2858,7 +2858,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -2966,7 +2966,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -2977,7 +2977,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -2988,7 +2988,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -2999,7 +2999,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3030,7 +3030,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -3080,7 +3080,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -3091,7 +3091,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -3199,7 +3199,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3210,7 +3210,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3221,7 +3221,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3232,7 +3232,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3263,7 +3263,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -3313,7 +3313,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -3324,7 +3324,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -3432,7 +3432,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3443,7 +3443,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3454,7 +3454,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3465,7 +3465,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3496,7 +3496,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -3546,7 +3546,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="900158" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -3557,7 +3557,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -3707,7 +3707,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3718,7 +3718,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3729,7 +3729,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3740,7 +3740,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3771,7 +3771,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -3821,7 +3821,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -3832,7 +3832,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -3940,7 +3940,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3951,7 +3951,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3962,7 +3962,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -3973,7 +3973,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4003,11 +4003,11 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-346.665" 
-          position.y="6501.98" 
-          rotation="-2.58504" 
+          position.x="-279.593" 
+          position.y="6506.48" 
+          rotation="-0.524698" 
           scale.x="1" 
-          scale.y="-1" >
+          scale.y="1" >
         </_Transform>
         <HitboxComponent 
           _enabled="0" 
@@ -4071,7 +4071,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -4081,8 +4081,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-346.665" 
-          spawn_pos.y="6501.98" 
+          spawn_pos.x="-279.593" 
+          spawn_pos.y="6506.48" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -4259,7 +4259,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.8038" 
+          x_phase_offset="-21.6666" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4270,7 +4270,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.8038" 
+          x_phase_offset="-21.6666" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4281,7 +4281,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.8038" 
+          x_phase_offset="-21.6666" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4292,7 +4292,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.8038" 
+          x_phase_offset="-21.6666" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4323,7 +4323,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -4373,7 +4373,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -4384,7 +4384,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -4492,7 +4492,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4503,7 +4503,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4514,7 +4514,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4525,7 +4525,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4555,11 +4555,11 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-340.722" 
-          position.y="6505.68" 
-          rotation="-2.58504" 
+          position.x="-285.651" 
+          position.y="6509.99" 
+          rotation="-0.524698" 
           scale.x="1" 
-          scale.y="-1" >
+          scale.y="1" >
         </_Transform>
         <HitboxComponent 
           _enabled="0" 
@@ -4623,7 +4623,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -4633,8 +4633,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-340.722" 
-          spawn_pos.y="6505.68" 
+          spawn_pos.x="-285.651" 
+          spawn_pos.y="6509.99" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -4742,7 +4742,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4753,7 +4753,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4764,7 +4764,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4775,7 +4775,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -4876,7 +4876,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -4926,7 +4926,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -4937,7 +4937,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -5045,7 +5045,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5056,7 +5056,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5067,7 +5067,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5078,7 +5078,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5108,11 +5108,11 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-340.722" 
-          position.y="6505.68" 
-          rotation="-2.58504" 
+          position.x="-285.651" 
+          position.y="6509.99" 
+          rotation="-0.524698" 
           scale.x="1" 
-          scale.y="-1" >
+          scale.y="1" >
         </_Transform>
         <HitboxComponent 
           _enabled="0" 
@@ -5176,7 +5176,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -5186,8 +5186,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-340.722" 
-          spawn_pos.y="6505.68" 
+          spawn_pos.x="-285.651" 
+          spawn_pos.y="6509.99" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -5364,7 +5364,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5375,7 +5375,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5386,7 +5386,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5397,7 +5397,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-21.3663" 
+          x_phase_offset="-21.2951" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5498,7 +5498,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -5548,7 +5548,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -5559,7 +5559,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -5667,7 +5667,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5678,7 +5678,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5689,7 +5689,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5700,7 +5700,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5731,7 +5731,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -5781,7 +5781,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -5792,7 +5792,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -5900,7 +5900,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5911,7 +5911,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5922,7 +5922,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5933,7 +5933,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -5964,7 +5964,7 @@
         tags="card_action" >
         <_Transform 
           position.x="-332.349" 
-          position.y="6514.9" 
+          position.y="6515.1" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -6014,7 +6014,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -6025,7 +6025,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="-332.349" 
-          spawn_pos.y="6514.9" 
+          spawn_pos.y="6515.1" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -6133,7 +6133,7 @@
           sprite_id="0" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -6144,7 +6144,7 @@
           sprite_id="1" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -6155,7 +6155,7 @@
           sprite_id="2" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -6166,7 +6166,7 @@
           sprite_id="3" 
           x_amount="0" 
           x_phase="16" 
-          x_phase_offset="-8.32038" 
+          x_phase_offset="-20.7718" 
           x_speed="0" 
           y_amount="1" 
           y_speed="2.5" >
@@ -6197,8 +6197,8 @@
       serialize="1" 
       tags="teleportable_NOT,item,wand" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="2.09801" 
         scale.x="1" 
         scale.y="-1" >
@@ -6453,7 +6453,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1012069" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -6463,8 +6463,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -6767,7 +6767,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -7000,7 +7000,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -7233,7 +7233,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -7466,7 +7466,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -7649,8 +7649,8 @@
       serialize="1" 
       tags="teleportable_NOT,item,wand" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="-0.0990236" 
         scale.x="1" 
         scale.y="-1" >
@@ -7905,7 +7905,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1198517" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -7915,8 +7915,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -8168,8 +8168,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -8236,7 +8236,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="1203202" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -8246,8 +8246,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -8612,8 +8612,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -8680,7 +8680,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -8690,8 +8690,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -9014,8 +9014,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -9082,7 +9082,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -9092,8 +9092,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -9416,8 +9416,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -9484,7 +9484,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -9494,8 +9494,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -9818,8 +9818,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -9886,7 +9886,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -9896,8 +9896,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -10220,8 +10220,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -10288,7 +10288,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -10298,8 +10298,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -10622,8 +10622,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -10690,7 +10690,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -10700,8 +10700,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -11024,8 +11024,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -11092,7 +11092,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -11102,8 +11102,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -11426,8 +11426,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -11494,7 +11494,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -11504,8 +11504,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -11828,8 +11828,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-324.388" 
-          position.y="6514.21" 
+          position.x="-286.207" 
+          position.y="6518.21" 
           rotation="-0.0990236" 
           scale.x="1" 
           scale.y="-1" >
@@ -11896,7 +11896,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -11906,8 +11906,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-324.388" 
-          spawn_pos.y="6514.21" 
+          spawn_pos.x="-286.207" 
+          spawn_pos.y="6518.21" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -12231,8 +12231,8 @@
       serialize="1" 
       tags="teleportable_NOT,item,wand" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="-0.394097" 
         scale.x="1" 
         scale.y="1" >
@@ -12471,7 +12471,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1205987" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -12481,8 +12481,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -12785,7 +12785,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -13018,7 +13018,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -13251,7 +13251,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -13484,7 +13484,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -13666,8 +13666,8 @@
         serialize="1" 
         tags="card_action" >
         <_Transform 
-          position.x="-321.269" 
-          position.y="6510.39" 
+          position.x="-283.087" 
+          position.y="6514.39" 
           rotation="-0.394097" 
           scale.x="1" 
           scale.y="1" >
@@ -13734,7 +13734,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -13744,8 +13744,8 @@
           remove_default_child_actions_on_death="0" 
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
-          spawn_pos.x="-321.269" 
-          spawn_pos.y="6510.39" 
+          spawn_pos.x="-283.087" 
+          spawn_pos.y="6514.39" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -14106,7 +14106,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -14339,7 +14339,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -14572,7 +14572,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="1123714" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -14847,7 +14847,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="1125899" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -15122,7 +15122,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -15355,7 +15355,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="394595" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -15588,7 +15588,7 @@
           item_pickup_radius="14.1" 
           mFramePickedUp="0" 
           max_child_items="0" 
-          next_frame_pickable="1230625" 
+          next_frame_pickable="1231254" 
           npc_next_frame_pickable="0" 
           permanently_attached="0" 
           play_hover_animation="0" 
@@ -15771,8 +15771,8 @@
       serialize="1" 
       tags="teleportable_NOT,hittable,item_pickup,item_physics,potion" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="-0.680501" 
         scale.x="1" 
         scale.y="1" >
@@ -16106,7 +16106,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -16116,8 +16116,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="$item_description_potion" 
         ui_display_description_on_pick_up_hint="0" 
@@ -16710,8 +16710,8 @@
       serialize="1" 
       tags="teleportable_NOT,hittable,item_pickup,item_physics,potion" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="-0.211021" 
         scale.x="1" 
         scale.y="1" >
@@ -17045,7 +17045,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="885335" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -17055,8 +17055,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="$item_description_potion" 
         ui_display_description_on_pick_up_hint="0" 
@@ -17603,8 +17603,8 @@
       serialize="1" 
       tags="teleportable_NOT,hittable,item_pickup,item_physics,potion" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="-0.371495" 
         scale.x="1" 
         scale.y="1" >
@@ -17938,7 +17938,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="976251" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -17948,8 +17948,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="$item_description_potion" 
         ui_display_description_on_pick_up_hint="0" 
@@ -18492,8 +18492,8 @@
       serialize="1" 
       tags="tablet,normal_tablet" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="-0.192039" 
         scale.x="1" 
         scale.y="1" >
@@ -18663,7 +18663,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1073199" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -18673,8 +18673,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="$bookdesc_corpse" 
         ui_display_description_on_pick_up_hint="0" 
@@ -19138,8 +19138,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -19189,7 +19189,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -19199,8 +19199,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -19371,8 +19371,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -19422,7 +19422,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1139789" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -19432,8 +19432,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -19604,8 +19604,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -19655,7 +19655,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -19665,8 +19665,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -19837,8 +19837,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -19905,7 +19905,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -19915,8 +19915,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -20226,8 +20226,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -20277,7 +20277,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -20287,8 +20287,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -20459,8 +20459,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -20510,7 +20510,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -20520,8 +20520,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -20692,8 +20692,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -20743,7 +20743,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="1140378" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -20753,8 +20753,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -20925,8 +20925,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -20993,7 +20993,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -21003,8 +21003,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -21258,8 +21258,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -21309,7 +21309,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -21319,8 +21319,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -21491,8 +21491,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -21542,7 +21542,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -21552,8 +21552,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -21724,8 +21724,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -21792,7 +21792,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -21802,8 +21802,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -22057,8 +22057,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -22125,7 +22125,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -22135,8 +22135,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -22446,8 +22446,8 @@
       serialize="1" 
       tags="card_action" >
       <_Transform 
-        position.x="-332.349" 
-        position.y="6515" 
+        position.x="-294.168" 
+        position.y="6519" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -22514,7 +22514,7 @@
         item_pickup_radius="14.1" 
         mFramePickedUp="0" 
         max_child_items="0" 
-        next_frame_pickable="1230625" 
+        next_frame_pickable="1231254" 
         npc_next_frame_pickable="0" 
         permanently_attached="0" 
         play_hover_animation="0" 
@@ -22524,8 +22524,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="-332.349" 
-        spawn_pos.y="6515" 
+        spawn_pos.x="-294.168" 
+        spawn_pos.y="6519" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -22802,10 +22802,10 @@
     serialize="1" 
     tags="perk_entity" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <GameEffectComponent 
@@ -22865,10 +22865,10 @@
     serialize="1" 
     tags="perk_entity,effect_protection" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <GameEffectComponent 
@@ -22928,10 +22928,10 @@
     serialize="1" 
     tags="perk_entity,effect_protection" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <GameEffectComponent 
@@ -22991,10 +22991,10 @@
     serialize="1" 
     tags="perk_entity" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <ElectricitySourceComponent 
@@ -23047,10 +23047,10 @@
     serialize="1" 
     tags="perk_entity,effect_protection" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <GameEffectComponent 
@@ -23154,10 +23154,10 @@
     serialize="1" 
     tags="perk_entity,effect_protection" >
     <_Transform 
-      position.x="-332.349" 
-      position.y="6515" 
+      position.x="-294.168" 
+      position.y="6519" 
       rotation="0" 
-      scale.x="-1" 
+      scale.x="1" 
       scale.y="1" >
     </_Transform>
     <GameEffectComponent 
