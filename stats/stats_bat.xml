@@ -1,0 +1,116 @@
+<Stats deaths="1819" kills="225" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="39" >
+    </E>
+    <E key="NULL | $damage_electricity" value="2" >
+    </E>
+    <E key="NULL | $damage_explosion" value="101" >
+    </E>
+    <E key="NULL | $damage_fire" value="347" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="74" >
+    </E>
+    <E key="NULL | damage from material: acid" value="1" >
+    </E>
+    <E key="NULL | damage from material: lava" value="42" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="2" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="3" >
+    </E>
+    <E key="bat | $damage_melee" value="4" >
+    </E>
+    <E key="bigfirebug | $damage_fire" value="5" >
+    </E>
+    <E key="bigfirebug | $damage_melee" value="2" >
+    </E>
+    <E key="death_ghost | $damage_curse" value="2" >
+    </E>
+    <E key="goblin_bomb | $damage_explosion" value="1" >
+    </E>
+    <E key="goblin_bomb | $damage_melee" value="3" >
+    </E>
+    <E key="homunculus | $damage_projectile" value="1" >
+    </E>
+    <E key="lukki_minion | $damage_curse" value="3" >
+    </E>
+    <E key="miner | $damage_explosion" value="11" >
+    </E>
+    <E key="miner | $damage_melee" value="5" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="physics_ragdoll_part_exploding | $damage_explosion" value="3" >
+    </E>
+    <E key="plague_rats_rat | $damage_melee" value="2" >
+    </E>
+    <E key="player | $damage_electricity" value="3" >
+    </E>
+    <E key="player | $damage_explosion" value="14" >
+    </E>
+    <E key="player | $damage_fire" value="9" >
+    </E>
+    <E key="player | $damage_projectile" value="789" >
+    </E>
+    <E key="player | $damage_slice" value="70" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="23" >
+    </E>
+    <E key="player_rng_items | $damage_fire" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="171" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="15" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="2" >
+    </E>
+    <E key="rat | $damage_melee" value="23" >
+    </E>
+    <E key="roboguard | $damage_melee" value="2" >
+    </E>
+    <E key="roboguard | $damage_projectile" value="1" >
+    </E>
+    <E key="shotgunner | $damage_melee" value="9" >
+    </E>
+    <E key="shotgunner | $damage_projectile" value="2" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="6" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="6" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="3" >
+    </E>
+    <E key="wizard_dark | $damage_projectile" value="1" >
+    </E>
+    <E key="worm | worm bite" value="9" >
+    </E>
+    <E key="worm_big | worm bite" value="1" >
+    </E>
+    <E key="worm_tiny | worm bite" value="5" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="4" >
+    </E>
+    <E key="firebug" value="36" >
+    </E>
+    <E key="goblin_bomb" value="7" >
+    </E>
+    <E key="miner" value="9" >
+    </E>
+    <E key="plague_rats_rat" value="1" >
+    </E>
+    <E key="rat" value="152" >
+    </E>
+    <E key="scorpion_watchtower" value="1" >
+    </E>
+    <E key="shotgunner" value="6" >
+    </E>
+    <E key="slimeshooter" value="1" >
+    </E>
+    <E key="slimespirit" value="2" >
+    </E>
+    <E key="zombie" value="6" >
+    </E>
+  </kill_map>
+</Stats>

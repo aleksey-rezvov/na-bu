@@ -1,0 +1,104 @@
+<Stats deaths="183" kills="148" player_kills="2" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="16" >
+    </E>
+    <E key="NULL | $damage_electricity" value="2" >
+    </E>
+    <E key="NULL | $damage_explosion" value="46" >
+    </E>
+    <E key="NULL | $damage_fire" value="6" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="NULL | damage from material: acid" value="3" >
+    </E>
+    <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="8" >
+    </E>
+    <E key="acidshooter | $damage_projectile" value="2" >
+    </E>
+    <E key="blob | $damage_melee" value="10" >
+    </E>
+    <E key="fly | $damage_melee" value="2" >
+    </E>
+    <E key="miniblob | $damage_melee" value="5" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="2" >
+    </E>
+    <E key="player | $damage_fire" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="49" >
+    </E>
+    <E key="player | $damage_slice" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_fire" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="9" >
+    </E>
+    <E key="playerghost | $damage_melee" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="2" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
+    </E>
+    <E key="tentacler | $damage_melee" value="2" >
+    </E>
+    <E key="tentacler_small | $damage_melee" value="1" >
+    </E>
+    <E key="thundermage | $damage_explosion" value="1" >
+    </E>
+    <E key="wizard_dark | $damage_explosion" value="3" >
+    </E>
+    <E key="wizard_dark | $damage_projectile" value="1" >
+    </E>
+    <E key="zombie | $damage_melee" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshot" value="1" >
+    </E>
+    <E key="ant" value="1" >
+    </E>
+    <E key="bat" value="1" >
+    </E>
+    <E key="blob" value="3" >
+    </E>
+    <E key="fly" value="3" >
+    </E>
+    <E key="frog" value="3" >
+    </E>
+    <E key="longleg" value="4" >
+    </E>
+    <E key="miniblob" value="15" >
+    </E>
+    <E key="pebble_player_physics" value="3" >
+    </E>
+    <E key="player" value="2" >
+    </E>
+    <E key="pollen" value="7" >
+    </E>
+    <E key="potion" value="1" >
+    </E>
+    <E key="rat" value="88" >
+    </E>
+    <E key="scavenger_invis" value="1" >
+    </E>
+    <E key="slimeshooter" value="2" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="1" >
+    </E>
+    <E key="tentacler_small" value="3" >
+    </E>
+    <E key="wizard_dark" value="4" >
+    </E>
+    <E key="zombie" value="5" >
+    </E>
+  </kill_map>
+</Stats>

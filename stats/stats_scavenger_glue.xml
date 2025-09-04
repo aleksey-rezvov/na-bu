@@ -1,0 +1,60 @@
+<Stats deaths="103" kills="50" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="4" >
+    </E>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="8" >
+    </E>
+    <E key="NULL | $damage_fire" value="8" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="3" >
+    </E>
+    <E key="NULL | damage from material: acid" value="4" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="2" >
+    </E>
+    <E key="homunculus | $damage_explosion" value="1" >
+    </E>
+    <E key="iceskull | $damage_explosion" value="1" >
+    </E>
+    <E key="iceskull | $damage_melee" value="3" >
+    </E>
+    <E key="lukki_minion | hit" value="1" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="4" >
+    </E>
+    <E key="player | $damage_projectile" value="44" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_drill" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="7" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="2" >
+    </E>
+    <E key="thunderskull | $damage_electricity" value="2" >
+    </E>
+    <E key="worm_big | worm bite" value="4" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="blob" value="2" >
+    </E>
+    <E key="flamer" value="1" >
+    </E>
+    <E key="lasershooter" value="1" >
+    </E>
+    <E key="maggot" value="1" >
+    </E>
+    <E key="miniblob" value="13" >
+    </E>
+    <E key="rat" value="31" >
+    </E>
+    <E key="slimeshooter" value="1" >
+    </E>
+  </kill_map>
+</Stats>

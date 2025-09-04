@@ -1,0 +1,80 @@
+<Stats deaths="500" kills="104" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="16" >
+    </E>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="94" >
+    </E>
+    <E key="NULL | $damage_melee" value="1" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="31" >
+    </E>
+    <E key="NULL | $damage_radioactive" value="104" >
+    </E>
+    <E key="NULL | damage from material: acid" value="1" >
+    </E>
+    <E key="NULL | damage from material: lava" value="19" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="4" >
+    </E>
+    <E key="bat | $damage_melee" value="7" >
+    </E>
+    <E key="bigfirebug | $damage_fire" value="4" >
+    </E>
+    <E key="bigfirebug | $damage_melee" value="1" >
+    </E>
+    <E key="death_ghost | $damage_curse" value="1" >
+    </E>
+    <E key="firebug | $damage_fire" value="8" >
+    </E>
+    <E key="goblin_bomb | $damage_explosion" value="11" >
+    </E>
+    <E key="miner | $damage_explosion" value="1" >
+    </E>
+    <E key="physics_ragdoll_part_exploding | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="5" >
+    </E>
+    <E key="player | $damage_fire" value="1" >
+    </E>
+    <E key="player | $damage_ice" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="124" >
+    </E>
+    <E key="player | $damage_slice" value="20" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="9" >
+    </E>
+    <E key="player_rng_items | $damage_fire" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="26" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="3" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="2" >
+    </E>
+    <E key="worm | worm bite" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="4" >
+    </E>
+    <E key="firebug" value="1" >
+    </E>
+    <E key="fly" value="1" >
+    </E>
+    <E key="goblin_bomb" value="11" >
+    </E>
+    <E key="miniblob" value="1" >
+    </E>
+    <E key="rat" value="80" >
+    </E>
+    <E key="worm_tiny" value="1" >
+    </E>
+    <E key="zombie" value="5" >
+    </E>
+  </kill_map>
+</Stats>

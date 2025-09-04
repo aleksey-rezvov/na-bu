@@ -1,0 +1,142 @@
+<Stats deaths="1372" kills="320" player_kills="3" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="26" >
+    </E>
+    <E key="NULL | $damage_electricity" value="17" >
+    </E>
+    <E key="NULL | $damage_explosion" value="82" >
+    </E>
+    <E key="NULL | $damage_fire" value="28" >
+    </E>
+    <E key="NULL | $damage_ice" value="5" >
+    </E>
+    <E key="NULL | $damage_melee" value="2" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="33" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="18" >
+    </E>
+    <E key="NULL | $damage_projectile" value="1" >
+    </E>
+    <E key="NULL | $damage_radioactive" value="27" >
+    </E>
+    <E key="NULL | damage from material: Poison" value="4" >
+    </E>
+    <E key="NULL | damage from material: acid" value="2" >
+    </E>
+    <E key="NULL | damage from material: freezing liquid" value="4" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="51" >
+    </E>
+    <E key="drone_lasership | $damage_projectile" value="9" >
+    </E>
+    <E key="giant | $damage_melee" value="1" >
+    </E>
+    <E key="icemage | $damage_explosion" value="1" >
+    </E>
+    <E key="iceskull | $damage_explosion" value="6" >
+    </E>
+    <E key="iceskull | $damage_ice" value="7" >
+    </E>
+    <E key="iceskull | $damage_melee" value="3" >
+    </E>
+    <E key="lukki_minion | $damage_curse" value="1" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="23" >
+    </E>
+    <E key="orb_laseremitter_four | $damage_plasmabeam" value="3" >
+    </E>
+    <E key="physics_ragdoll_part_exploding | $damage_explosion" value="21" >
+    </E>
+    <E key="plague_rats_rat | $damage_melee" value="5" >
+    </E>
+    <E key="player | $damage_electricity" value="21" >
+    </E>
+    <E key="player | $damage_explosion" value="82" >
+    </E>
+    <E key="player | $damage_fire" value="11" >
+    </E>
+    <E key="player | $damage_ice" value="6" >
+    </E>
+    <E key="player | $damage_projectile" value="693" >
+    </E>
+    <E key="player | $damage_slice" value="13" >
+    </E>
+    <E key="player_rng_items | $damage_drill" value="10" >
+    </E>
+    <E key="player_rng_items | $damage_electricity" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_fire" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="67" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="8" >
+    </E>
+    <E key="rat | $damage_melee" value="2" >
+    </E>
+    <E key="scavenger_clusterbomb | $damage_projectile" value="3" >
+    </E>
+    <E key="scavenger_grenade | $damage_melee" value="1" >
+    </E>
+    <E key="scavenger_grenade | $damage_projectile" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="4" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="1" >
+    </E>
+    <E key="sniper | $damage_projectile" value="6" >
+    </E>
+    <E key="tentacler | $damage_melee" value="1" >
+    </E>
+    <E key="thundermage | $damage_electricity" value="1" >
+    </E>
+    <E key="thundermage | $damage_explosion" value="1" >
+    </E>
+    <E key="thunderskull | $damage_electricity" value="1" >
+    </E>
+    <E key="turret_left | $damage_projectile" value="1" >
+    </E>
+    <E key="worm | worm bite" value="6" >
+    </E>
+    <E key="worm_big | worm bite" value="37" >
+    </E>
+    <E key="worm_tiny | worm bite" value="6" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bigzombie" value="1" >
+    </E>
+    <E key="drone_lasership" value="3" >
+    </E>
+    <E key="fish" value="1" >
+    </E>
+    <E key="fish_large" value="2" >
+    </E>
+    <E key="glue" value="1" >
+    </E>
+    <E key="iceskull" value="28" >
+    </E>
+    <E key="pebble_physics" value="2" >
+    </E>
+    <E key="plague_rats_rat" value="4" >
+    </E>
+    <E key="player" value="3" >
+    </E>
+    <E key="player_rng_items" value="2" >
+    </E>
+    <E key="rat" value="263" >
+    </E>
+    <E key="scavenger_grenade" value="2" >
+    </E>
+    <E key="slimeshooter" value="4" >
+    </E>
+    <E key="thunderskull" value="3" >
+    </E>
+    <E key="zombie_weak" value="1" >
+    </E>
+  </kill_map>
+</Stats>

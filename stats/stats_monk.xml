@@ -1,0 +1,22 @@
+<Stats deaths="10" kills="15" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="2" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="NULL | damage from material: freezing liquid" value="2" >
+    </E>
+    <E key="player | $damage_explosion" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="3" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="iceskull" value="3" >
+    </E>
+    <E key="rat" value="11" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="1" >
+    </E>
+  </kill_map>
+</Stats>

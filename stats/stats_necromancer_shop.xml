@@ -1,0 +1,26 @@
+<Stats deaths="52" kills="168" player_kills="17" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_physicshit" value="31" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="14" >
+    </E>
+    <E key="player | $damage_slice" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="3" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="fish" value="145" >
+    </E>
+    <E key="player" value="17" >
+    </E>
+    <E key="player_rng_items" value="2" >
+    </E>
+    <E key="pollen" value="3" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="1" >
+    </E>
+  </kill_map>
+</Stats>

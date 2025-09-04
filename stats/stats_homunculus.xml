@@ -1,0 +1,22 @@
+<Stats deaths="1" kills="14" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="1" >
+    </E>
+    <E key="bigbat" value="2" >
+    </E>
+    <E key="bigfirebug" value="1" >
+    </E>
+    <E key="iceskull" value="3" >
+    </E>
+    <E key="pebble_physics" value="4" >
+    </E>
+    <E key="rat" value="2" >
+    </E>
+    <E key="scavenger_glue" value="1" >
+    </E>
+  </kill_map>
+</Stats>

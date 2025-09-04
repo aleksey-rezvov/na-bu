@@ -1,0 +1,100 @@
+<Stats deaths="115" kills="239" player_kills="7" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_electricity" value="4" >
+    </E>
+    <E key="NULL | $damage_explosion" value="39" >
+    </E>
+    <E key="NULL | damage from material: acid" value="5" >
+    </E>
+    <E key="NULL | damage from material: concentrated mana" value="2" >
+    </E>
+    <E key="ant | $damage_melee" value="1" >
+    </E>
+    <E key="effect_curse_cloud_01_temporary | $damage_explosion" value="1" >
+    </E>
+    <E key="lukki_minion | $damage_curse" value="1" >
+    </E>
+    <E key="maggot | $damage_explosion" value="1" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="3" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="9" >
+    </E>
+    <E key="player | $damage_projectile" value="30" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_electricity" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="10" >
+    </E>
+    <E key="roboguard | $damage_explosion" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="4" >
+    </E>
+    <E key="acidshot" value="3" >
+    </E>
+    <E key="ant" value="7" >
+    </E>
+    <E key="bat" value="3" >
+    </E>
+    <E key="bigzombie" value="1" >
+    </E>
+    <E key="blob" value="14" >
+    </E>
+    <E key="duck" value="1" >
+    </E>
+    <E key="egg_purple" value="1" >
+    </E>
+    <E key="firebug" value="9" >
+    </E>
+    <E key="fly" value="3" >
+    </E>
+    <E key="frog" value="2" >
+    </E>
+    <E key="frog_big" value="2" >
+    </E>
+    <E key="longleg" value="14" >
+    </E>
+    <E key="miniblob" value="43" >
+    </E>
+    <E key="player" value="7" >
+    </E>
+    <E key="player_rng_items" value="2" >
+    </E>
+    <E key="pollen" value="6" >
+    </E>
+    <E key="potion" value="2" >
+    </E>
+    <E key="rat" value="73" >
+    </E>
+    <E key="roboguard" value="2" >
+    </E>
+    <E key="scavenger_invis" value="1" >
+    </E>
+    <E key="slimeshooter" value="6" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="2" >
+    </E>
+    <E key="tentacler" value="2" >
+    </E>
+    <E key="tentacler_small" value="8" >
+    </E>
+    <E key="wizard_neutral" value="1" >
+    </E>
+    <E key="wizard_swapper" value="2" >
+    </E>
+    <E key="wizard_twitchy" value="1" >
+    </E>
+    <E key="zombie" value="17" >
+    </E>
+  </kill_map>
+</Stats>

@@ -1,0 +1,56 @@
+<Stats deaths="240" kills="21" player_kills="1" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="3" >
+    </E>
+    <E key="NULL | $damage_explosion" value="109" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="7" >
+    </E>
+    <E key="NULL | damage from material: Water" value="22" >
+    </E>
+    <E key="acidshooter_weak | $damage_projectile" value="1" >
+    </E>
+    <E key="firebug | $damage_fire" value="1" >
+    </E>
+    <E key="firemage_weak | $damage_explosion" value="2" >
+    </E>
+    <E key="firemage_weak | $damage_fire" value="1" >
+    </E>
+    <E key="fireskull | $damage_explosion" value="1" >
+    </E>
+    <E key="fly | $damage_melee" value="1" >
+    </E>
+    <E key="miner | $damage_explosion" value="1" >
+    </E>
+    <E key="miner_weak | $damage_explosion" value="7" >
+    </E>
+    <E key="player | $damage_explosion" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="46" >
+    </E>
+    <E key="player | $damage_slice" value="20" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="8" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="4" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="1" >
+    </E>
+    <E key="shotgunner | $damage_projectile" value="1" >
+    </E>
+    <E key="slimeshooter_weak | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="fireskull" value="1" >
+    </E>
+    <E key="longleg" value="1" >
+    </E>
+    <E key="player" value="1" >
+    </E>
+    <E key="rat" value="18" >
+    </E>
+  </kill_map>
+</Stats>

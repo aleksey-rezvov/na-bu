@@ -1,0 +1,110 @@
+<Stats deaths="520" kills="553" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="2" >
+    </E>
+    <E key="NULL | $damage_electricity" value="3" >
+    </E>
+    <E key="NULL | $damage_explosion" value="37" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="32" >
+    </E>
+    <E key="NULL | $damage_projectile" value="1" >
+    </E>
+    <E key="homunculus | $damage_projectile" value="3" >
+    </E>
+    <E key="iceskull | $damage_explosion" value="64" >
+    </E>
+    <E key="iceskull | $damage_melee" value="2" >
+    </E>
+    <E key="lukki_minion | $damage_curse" value="2" >
+    </E>
+    <E key="monk | $damage_projectile" value="3" >
+    </E>
+    <E key="phantom_a | $damage_projectile" value="1" >
+    </E>
+    <E key="player | $damage_electricity" value="3" >
+    </E>
+    <E key="player | $damage_explosion" value="4" >
+    </E>
+    <E key="player | $damage_fire" value="4" >
+    </E>
+    <E key="player | $damage_projectile" value="162" >
+    </E>
+    <E key="player | $damage_slice" value="10" >
+    </E>
+    <E key="player_rng_items | $damage_drill" value="5" >
+    </E>
+    <E key="player_rng_items | $damage_electricity" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_fire" value="2" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="20" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="4" >
+    </E>
+    <E key="scavenger_grenade | $damage_melee" value="4" >
+    </E>
+    <E key="scavenger_grenade | $damage_projectile" value="24" >
+    </E>
+    <E key="scavenger_leader | $damage_projectile" value="1" >
+    </E>
+    <E key="scavenger_smg | $damage_explosion" value="1" >
+    </E>
+    <E key="scavenger_smg | $damage_melee" value="2" >
+    </E>
+    <E key="scavenger_smg | $damage_projectile" value="13" >
+    </E>
+    <E key="shotgunner | $damage_melee" value="2" >
+    </E>
+    <E key="shotgunner | $damage_projectile" value="21" >
+    </E>
+    <E key="sniper | $damage_explosion" value="1" >
+    </E>
+    <E key="sniper | $damage_projectile" value="50" >
+    </E>
+    <E key="tank | $damage_projectile" value="9" >
+    </E>
+    <E key="tank_rocket | $damage_explosion" value="4" >
+    </E>
+    <E key="tank_rocket | $damage_projectile" value="4" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+    <E key="worm_big | worm bite" value="16" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="egg_monster" value="1" >
+    </E>
+    <E key="glue" value="33" >
+    </E>
+    <E key="iceskull" value="66" >
+    </E>
+    <E key="pebble_physics" value="2" >
+    </E>
+    <E key="radioactive_blob_trail" value="1" >
+    </E>
+    <E key="rat" value="320" >
+    </E>
+    <E key="scavenger_glue" value="4" >
+    </E>
+    <E key="scavenger_grenade" value="16" >
+    </E>
+    <E key="scavenger_smg" value="33" >
+    </E>
+    <E key="shotgunner" value="37" >
+    </E>
+    <E key="slimeshooter" value="16" >
+    </E>
+    <E key="sniper" value="14" >
+    </E>
+    <E key="worm" value="1" >
+    </E>
+    <E key="worm_big" value="2" >
+    </E>
+    <E key="worm_tiny" value="6" >
+    </E>
+    <E key="zombie" value="1" >
+    </E>
+  </kill_map>
+</Stats>

@@ -1,0 +1,82 @@
+<Stats deaths="173" kills="258" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="14" >
+    </E>
+    <E key="NULL | $damage_explosion" value="54" >
+    </E>
+    <E key="NULL | $damage_fire" value="5" >
+    </E>
+    <E key="NULL | damage from material: freezing liquid" value="1" >
+    </E>
+    <E key="acidshooter | $damage_projectile" value="2" >
+    </E>
+    <E key="bigzombietorso | $damage_melee" value="1" >
+    </E>
+    <E key="death_ghost | $damage_curse" value="1" >
+    </E>
+    <E key="giantshooter | $damage_melee" value="1" >
+    </E>
+    <E key="miniblob | $damage_melee" value="9" >
+    </E>
+    <E key="orb_laseremitter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="orb_laseremitter_cutter | $damage_plasmabeam" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="47" >
+    </E>
+    <E key="player | $damage_slice" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="3" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="9" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="1" >
+    </E>
+    <E key="roboguard | $damage_melee" value="4" >
+    </E>
+    <E key="roboguard | $damage_projectile" value="3" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="2" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="1" >
+    </E>
+    <E key="tentacler_small | $damage_melee" value="8" >
+    </E>
+    <E key="wizard_dark | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="1" >
+    </E>
+    <E key="blob" value="42" >
+    </E>
+    <E key="drone_physics" value="1" >
+    </E>
+    <E key="frog" value="4" >
+    </E>
+    <E key="frog_big" value="2" >
+    </E>
+    <E key="miner" value="2" >
+    </E>
+    <E key="miniblob" value="145" >
+    </E>
+    <E key="rat" value="27" >
+    </E>
+    <E key="roboguard" value="1" >
+    </E>
+    <E key="scavenger_invis" value="1" >
+    </E>
+    <E key="slimeshooter" value="2" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="1" >
+    </E>
+    <E key="tentacler_small" value="2" >
+    </E>
+    <E key="wizard_swapper" value="1" >
+    </E>
+    <E key="zombie" value="26" >
+    </E>
+  </kill_map>
+</Stats>

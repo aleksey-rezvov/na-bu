@@ -1,0 +1,38 @@
+<Stats deaths="64" kills="36" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="1" >
+    </E>
+    <E key="NULL | $damage_electricity" value="5" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="6" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="33" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="8" >
+    </E>
+    <E key="rat | $damage_melee" value="1" >
+    </E>
+    <E key="sniper | $damage_projectile" value="1" >
+    </E>
+    <E key="worm | worm bite" value="2" >
+    </E>
+    <E key="worm_big | worm bite" value="4" >
+    </E>
+    <E key="worm_tiny | worm bite" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="rat" value="33" >
+    </E>
+    <E key="scavenger_grenade" value="1" >
+    </E>
+    <E key="shotgunner" value="1" >
+    </E>
+    <E key="worm_tiny" value="1" >
+    </E>
+  </kill_map>
+</Stats>

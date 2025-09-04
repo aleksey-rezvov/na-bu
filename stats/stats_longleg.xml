@@ -1,0 +1,186 @@
+<Stats deaths="6617" kills="243" player_kills="5" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="153" >
+    </E>
+    <E key="NULL | $damage_electricity" value="9" >
+    </E>
+    <E key="NULL | $damage_explosion" value="281" >
+    </E>
+    <E key="NULL | $damage_fire" value="1080" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="142" >
+    </E>
+    <E key="NULL | $damage_plasmabeam" value="4" >
+    </E>
+    <E key="NULL | $damage_projectile" value="1" >
+    </E>
+    <E key="NULL | $damage_slice" value="1" >
+    </E>
+    <E key="NULL | damage from material: Poison" value="6" >
+    </E>
+    <E key="NULL | damage from material: acid" value="67" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="2" >
+    </E>
+    <E key="NULL | damage from material: lava" value="41" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="5" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="28" >
+    </E>
+    <E key="acidshooter | $damage_projectile" value="3" >
+    </E>
+    <E key="acidshooter_weak | $damage_melee" value="2" >
+    </E>
+    <E key="acidshooter_weak | $damage_projectile" value="4" >
+    </E>
+    <E key="blob | $damage_melee" value="35" >
+    </E>
+    <E key="boss_pit | $damage_explosion" value="3" >
+    </E>
+    <E key="boss_pit | $damage_projectile" value="6" >
+    </E>
+    <E key="drone_physics | $damage_projectile" value="7" >
+    </E>
+    <E key="firemage_weak | $damage_explosion" value="24" >
+    </E>
+    <E key="firemage_weak | $damage_fire" value="22" >
+    </E>
+    <E key="firemage_weak | $damage_melee" value="7" >
+    </E>
+    <E key="fireskull | $damage_melee" value="1" >
+    </E>
+    <E key="fly | $damage_melee" value="15" >
+    </E>
+    <E key="frog_big | $damage_melee" value="3" >
+    </E>
+    <E key="giantshooter_weak | $damage_melee" value="1" >
+    </E>
+    <E key="longleg | $damage_melee" value="4" >
+    </E>
+    <E key="lukki_minion | $damage_curse" value="9" >
+    </E>
+    <E key="maggot | $damage_explosion" value="12" >
+    </E>
+    <E key="miner | $damage_explosion" value="2" >
+    </E>
+    <E key="miner_weak | $damage_explosion" value="192" >
+    </E>
+    <E key="miner_weak | $damage_melee" value="47" >
+    </E>
+    <E key="miner_weak | $damage_projectile" value="2" >
+    </E>
+    <E key="miniblob | $damage_melee" value="8" >
+    </E>
+    <E key="physics_ragdoll_part_exploding | $damage_explosion" value="10" >
+    </E>
+    <E key="player | $damage_electricity" value="3" >
+    </E>
+    <E key="player | $damage_explosion" value="66" >
+    </E>
+    <E key="player | $damage_fire" value="13" >
+    </E>
+    <E key="player | $damage_projectile" value="2888" >
+    </E>
+    <E key="player | $damage_slice" value="197" >
+    </E>
+    <E key="player | bzzt!" value="6" >
+    </E>
+    <E key="player_rng_items | $damage_explosion" value="22" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="596" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="43" >
+    </E>
+    <E key="roboguard | $damage_explosion" value="1" >
+    </E>
+    <E key="roboguard | $damage_melee" value="4" >
+    </E>
+    <E key="roboguard | $damage_projectile" value="9" >
+    </E>
+    <E key="scavenger_leader | $damage_projectile" value="1" >
+    </E>
+    <E key="shaman | $damage_projectile" value="11" >
+    </E>
+    <E key="shooterflower | $damage_projectile" value="1" >
+    </E>
+    <E key="shotgunner | $damage_projectile" value="3" >
+    </E>
+    <E key="shotgunner_weak | $damage_explosion" value="1" >
+    </E>
+    <E key="shotgunner_weak | $damage_melee" value="32" >
+    </E>
+    <E key="shotgunner_weak | $damage_projectile" value="109" >
+    </E>
+    <E key="slimeshooter | $damage_explosion" value="9" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="12" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="5" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_projectile" value="10" >
+    </E>
+    <E key="slimeshooter_weak | $damage_explosion" value="22" >
+    </E>
+    <E key="slimeshooter_weak | $damage_melee" value="6" >
+    </E>
+    <E key="slimeshooter_weak | $damage_projectile" value="59" >
+    </E>
+    <E key="tentacler | $damage_melee" value="2" >
+    </E>
+    <E key="tentacler_small | $damage_melee" value="9" >
+    </E>
+    <E key="wizard_dark | $damage_projectile" value="4" >
+    </E>
+    <E key="wizard_tele | $damage_projectile" value="1" >
+    </E>
+    <E key="worm | worm bite" value="43" >
+    </E>
+    <E key="worm_big | worm bite" value="4" >
+    </E>
+    <E key="worm_end | worm bite" value="2" >
+    </E>
+    <E key="worm_skull | worm bite" value="1" >
+    </E>
+    <E key="worm_tiny | worm bite" value="21" >
+    </E>
+    <E key="zombie | $damage_melee" value="3" >
+    </E>
+    <E key="zombie_weak | $damage_melee" value="159" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter_weak" value="1" >
+    </E>
+    <E key="blob" value="2" >
+    </E>
+    <E key="firemage_weak" value="1" >
+    </E>
+    <E key="frog" value="1" >
+    </E>
+    <E key="longleg" value="4" >
+    </E>
+    <E key="miner_weak" value="51" >
+    </E>
+    <E key="miniblob" value="1" >
+    </E>
+    <E key="player" value="5" >
+    </E>
+    <E key="player_rng_items" value="1" >
+    </E>
+    <E key="rat" value="3" >
+    </E>
+    <E key="shotgunner" value="1" >
+    </E>
+    <E key="shotgunner_weak" value="23" >
+    </E>
+    <E key="slimeshooter_weak" value="12" >
+    </E>
+    <E key="wizard_swapper" value="1" >
+    </E>
+    <E key="zombie" value="3" >
+    </E>
+    <E key="zombie_weak" value="133" >
+    </E>
+  </kill_map>
+</Stats>

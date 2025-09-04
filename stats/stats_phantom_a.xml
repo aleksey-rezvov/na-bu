@@ -1,0 +1,28 @@
+<Stats deaths="12" kills="8" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="enlightened_alchemist | $damage_electricity" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="8" >
+    </E>
+    <E key="sniper | $damage_melee" value="1" >
+    </E>
+    <E key="tank | $damage_explosion" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="iceskull" value="1" >
+    </E>
+    <E key="necromancer" value="1" >
+    </E>
+    <E key="rat" value="1" >
+    </E>
+    <E key="scavenger_smg" value="3" >
+    </E>
+    <E key="wizard_neutral" value="1" >
+    </E>
+    <E key="wizard_returner" value="1" >
+    </E>
+  </kill_map>
+</Stats>

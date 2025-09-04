@@ -1,0 +1,94 @@
+<Stats deaths="0" kills="252" player_kills="0" player_projectile_count="0" >
+  <death_map>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="2" >
+    </E>
+    <E key="acidshot" value="6" >
+    </E>
+    <E key="alchemist" value="2" >
+    </E>
+    <E key="ant" value="1" >
+    </E>
+    <E key="bat" value="6" >
+    </E>
+    <E key="bigbat" value="1" >
+    </E>
+    <E key="bigzombiehead" value="1" >
+    </E>
+    <E key="bigzombietorso" value="1" >
+    </E>
+    <E key="blob" value="3" >
+    </E>
+    <E key="cocktail" value="1" >
+    </E>
+    <E key="drone_physics" value="1" >
+    </E>
+    <E key="egg_monster" value="2" >
+    </E>
+    <E key="firebug" value="17" >
+    </E>
+    <E key="fungus" value="2" >
+    </E>
+    <E key="giant" value="3" >
+    </E>
+    <E key="glitter_bomb" value="1" >
+    </E>
+    <E key="goblin_bomb" value="4" >
+    </E>
+    <E key="icemage" value="2" >
+    </E>
+    <E key="iceskull" value="10" >
+    </E>
+    <E key="longleg" value="2" >
+    </E>
+    <E key="miner" value="8" >
+    </E>
+    <E key="miner_fire" value="3" >
+    </E>
+    <E key="miner_weak" value="4" >
+    </E>
+    <E key="miniblob" value="20" >
+    </E>
+    <E key="pebble_physics" value="6" >
+    </E>
+    <E key="powder_stash" value="1" >
+    </E>
+    <E key="rat" value="17" >
+    </E>
+    <E key="scavenger_grenade" value="35" >
+    </E>
+    <E key="scavenger_invis" value="2" >
+    </E>
+    <E key="scavenger_leader" value="2" >
+    </E>
+    <E key="scavenger_smg" value="18" >
+    </E>
+    <E key="shotgunner" value="18" >
+    </E>
+    <E key="shotgunner_weak" value="1" >
+    </E>
+    <E key="slimeshooter" value="14" >
+    </E>
+    <E key="sniper" value="6" >
+    </E>
+    <E key="tank" value="4" >
+    </E>
+    <E key="tentacler" value="5" >
+    </E>
+    <E key="tentacler_small" value="2" >
+    </E>
+    <E key="thundermage" value="3" >
+    </E>
+    <E key="tnt" value="1" >
+    </E>
+    <E key="wizard_neutral" value="1" >
+    </E>
+    <E key="wizard_swapper" value="2" >
+    </E>
+    <E key="wizard_tele" value="1" >
+    </E>
+    <E key="zombie_weak" value="10" >
+    </E>
+  </kill_map>
+</Stats>

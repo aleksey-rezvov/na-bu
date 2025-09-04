@@ -1,0 +1,38 @@
+<Stats deaths="29" kills="1" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="1" >
+    </E>
+    <E key="NULL | $damage_electricity" value="1" >
+    </E>
+    <E key="NULL | $damage_explosion" value="7" >
+    </E>
+    <E key="NULL | $damage_fire" value="2" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="1" >
+    </E>
+    <E key="NULL | damage from material: acid" value="3" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="5" >
+    </E>
+    <E key="player | $damage_slice" value="1" >
+    </E>
+    <E key="roboguard | $damage_projectile" value="1" >
+    </E>
+    <E key="scavenger_grenade | $damage_projectile" value="1" >
+    </E>
+    <E key="scavenger_leader | $damage_projectile" value="1" >
+    </E>
+    <E key="scavenger_mine | $damage_projectile" value="2" >
+    </E>
+    <E key="sniper | $damage_melee" value="1" >
+    </E>
+    <E key="tank | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="sniper" value="1" >
+    </E>
+  </kill_map>
+</Stats>

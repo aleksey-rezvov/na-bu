@@ -1,0 +1,76 @@
+<Stats deaths="327" kills="49" player_kills="2" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="4" >
+    </E>
+    <E key="NULL | $damage_explosion" value="25" >
+    </E>
+    <E key="NULL | $damage_physicshit" value="18" >
+    </E>
+    <E key="NULL | $damage_projectile" value="1" >
+    </E>
+    <E key="NULL | $damage_water" value="7" >
+    </E>
+    <E key="NULL | damage from material: Water" value="48" >
+    </E>
+    <E key="homunculus | $damage_projectile" value="1" >
+    </E>
+    <E key="lukki_minion | $damage_curse" value="1" >
+    </E>
+    <E key="miner | $damage_explosion" value="4" >
+    </E>
+    <E key="miner | $damage_melee" value="1" >
+    </E>
+    <E key="miniblob | $damage_melee" value="1" >
+    </E>
+    <E key="player | $damage_explosion" value="4" >
+    </E>
+    <E key="player | $damage_fire" value="4" >
+    </E>
+    <E key="player | $damage_projectile" value="140" >
+    </E>
+    <E key="player | $damage_slice" value="18" >
+    </E>
+    <E key="player_rng_items | $damage_projectile" value="28" >
+    </E>
+    <E key="player_rng_items | $damage_slice" value="3" >
+    </E>
+    <E key="playerghost | $damage_melee" value="1" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="2" >
+    </E>
+    <E key="rat | $damage_melee" value="1" >
+    </E>
+    <E key="shotgunner | $damage_projectile" value="10" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="1" >
+    </E>
+    <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
+    </E>
+    <E key="tentacler | $damage_melee" value="1" >
+    </E>
+    <E key="worm | worm bite" value="1" >
+    </E>
+    <E key="worm_tiny | worm bite" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="7" >
+    </E>
+    <E key="goblin_bomb" value="5" >
+    </E>
+    <E key="miner" value="3" >
+    </E>
+    <E key="miner_fire" value="1" >
+    </E>
+    <E key="player" value="2" >
+    </E>
+    <E key="rat" value="14" >
+    </E>
+    <E key="shotgunner" value="10" >
+    </E>
+    <E key="slimeshooter" value="6" >
+    </E>
+    <E key="slimeshooter_weak" value="1" >
+    </E>
+  </kill_map>
+</Stats>

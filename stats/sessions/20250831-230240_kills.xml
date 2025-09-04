@@ -1,0 +1,108 @@
+<Stats deaths="1" kills="358" player_kills="1" player_projectile_count="0" >
+  <death_map>
+    <E key="player | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="acidshooter" value="1" >
+    </E>
+    <E key="acidshooter_weak" value="1" >
+    </E>
+    <E key="acidshot" value="6" >
+    </E>
+    <E key="bigbat" value="2" >
+    </E>
+    <E key="blob" value="5" >
+    </E>
+    <E key="chest_mimic" value="1" >
+    </E>
+    <E key="drone_physics" value="1" >
+    </E>
+    <E key="egg_slime" value="2" >
+    </E>
+    <E key="firebug" value="5" >
+    </E>
+    <E key="fish" value="5" >
+    </E>
+    <E key="fish_large" value="3" >
+    </E>
+    <E key="fly" value="38" >
+    </E>
+    <E key="flynest" value="3" >
+    </E>
+    <E key="frog" value="3" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
+    <E key="fungus" value="1" >
+    </E>
+    <E key="giant" value="2" >
+    </E>
+    <E key="icemage" value="1" >
+    </E>
+    <E key="iceskull" value="19" >
+    </E>
+    <E key="longleg" value="28" >
+    </E>
+    <E key="miner" value="1" >
+    </E>
+    <E key="miner_fire" value="1" >
+    </E>
+    <E key="miner_weak" value="14" >
+    </E>
+    <E key="miniblob" value="28" >
+    </E>
+    <E key="pebble_physics" value="3" >
+    </E>
+    <E key="phantom_b" value="1" >
+    </E>
+    <E key="player" value="1" >
+    </E>
+    <E key="potion" value="2" >
+    </E>
+    <E key="rat" value="21" >
+    </E>
+    <E key="roboguard" value="3" >
+    </E>
+    <E key="scavenger_glue" value="5" >
+    </E>
+    <E key="scavenger_grenade" value="29" >
+    </E>
+    <E key="scavenger_invis" value="3" >
+    </E>
+    <E key="scavenger_leader" value="2" >
+    </E>
+    <E key="scavenger_smg" value="21" >
+    </E>
+    <E key="shotgunner" value="17" >
+    </E>
+    <E key="shotgunner_weak" value="4" >
+    </E>
+    <E key="slimeshooter" value="8" >
+    </E>
+    <E key="slimeshooter_weak" value="5" >
+    </E>
+    <E key="sniper" value="16" >
+    </E>
+    <E key="spidernest" value="1" >
+    </E>
+    <E key="swarm_fly" value="12" >
+    </E>
+    <E key="tank" value="3" >
+    </E>
+    <E key="tentacler" value="5" >
+    </E>
+    <E key="tentacler_small" value="6" >
+    </E>
+    <E key="thundermage" value="1" >
+    </E>
+    <E key="thunderskull" value="1" >
+    </E>
+    <E key="wizard_swapper" value="1" >
+    </E>
+    <E key="zombie" value="4" >
+    </E>
+    <E key="zombie_weak" value="11" >
+    </E>
+  </kill_map>
+</Stats>
