@@ -1,4 +1,4 @@
-<Stats deaths="1372" kills="320" player_kills="3" player_projectile_count="0" >
+<Stats deaths="1373" kills="320" player_kills="3" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="26" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="82" >
     </E>
-    <E key="NULL | $damage_fire" value="28" >
+    <E key="NULL | $damage_fire" value="29" >
     </E>
     <E key="NULL | $damage_ice" value="5" >
     </E>

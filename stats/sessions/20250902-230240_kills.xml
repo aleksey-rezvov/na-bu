@@ -1,4 +1,4 @@
-<Stats deaths="0" kills="551" player_kills="1" player_projectile_count="0" >
+<Stats deaths="0" kills="572" player_kills="1" player_projectile_count="0" >
   <death_map>
   </death_map>
   <kill_map>
@@ -26,6 +26,8 @@
     </E>
     <E key="blob" value="5" >
     </E>
+    <E key="bloom" value="1" >
+    </E>
     <E key="drone_lasership" value="12" >
     </E>
     <E key="drone_physics" value="1" >
@@ -37,6 +39,8 @@
     <E key="fireskull" value="2" >
     </E>
     <E key="fish_large" value="1" >
+    </E>
+    <E key="fly" value="6" >
     </E>
     <E key="frog" value="5" >
     </E>
@@ -53,6 +57,14 @@
     <E key="iceskull" value="16" >
     </E>
     <E key="longleg" value="14" >
+    </E>
+    <E key="lukki" value="1" >
+    </E>
+    <E key="lukki_eggs" value="1" >
+    </E>
+    <E key="lukki_longleg" value="2" >
+    </E>
+    <E key="lukki_tiny" value="7" >
     </E>
     <E key="miner" value="20" >
     </E>
@@ -76,6 +88,8 @@
     </E>
     <E key="roboguard" value="2" >
     </E>
+    <E key="scavenger_clusterbomb" value="1" >
+    </E>
     <E key="scavenger_glue" value="2" >
     </E>
     <E key="scavenger_grenade" value="65" >
@@ -87,6 +101,8 @@
     <E key="scavenger_leader" value="2" >
     </E>
     <E key="scavenger_smg" value="76" >
+    </E>
+    <E key="shooterflower" value="2" >
     </E>
     <E key="shotgunner" value="34" >
     </E>

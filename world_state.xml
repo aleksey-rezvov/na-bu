@@ -23,7 +23,7 @@
     clouds_02_target="18.061" 
     consume_actions="1" 
     damage_flash_multiplier="1" 
-    day_count="32" 
+    day_count="33" 
     fog="0.0049875" 
     fog_target="0" 
     global_genome_relations_modifier="0" 
@@ -55,9 +55,9 @@
     rain_target="1" 
     session_stat_file="??STA/sessions/20250902-230240" 
     sky_sunset_alpha_target="1" 
-    time="0.686127" 
+    time="0.165429" 
     time_dt="1" 
-    time_total="31.486" 
+    time_total="31.9617" 
     trick_kill_gold_multiplier="2" 
     twitch_has_been_active_during_this_run="0" 
     wind="-0.133477" 
@@ -159,11 +159,11 @@
       </E>
       <E 
         key="visited_biomes" 
-        value="$biome_holymountain,$biome_snowcastle,_EMPTY_,$biome_snowcave,$biome_holymountai" >
+        value="$biome_dragoncave,$biome_rainforest,$biome_holymountain,$biome_snowcastle,_EMPTY" >
       </E>
       <E 
         key="visited_biomes_count" 
-        value="26" >
+        value="28" >
       </E>
     </lua_globals>
     <pending_portals>
