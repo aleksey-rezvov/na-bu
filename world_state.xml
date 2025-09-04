@@ -55,13 +55,13 @@
     rain_target="1" 
     session_stat_file="??STA/sessions/20250902-230240" 
     sky_sunset_alpha_target="1" 
-    time="0.47834" 
+    time="0.686127" 
     time_dt="1" 
-    time_total="31.2797" 
+    time_total="31.486" 
     trick_kill_gold_multiplier="2" 
     twitch_has_been_active_during_this_run="0" 
-    wind="-0.174394" 
-    wind_speed="-10.4637" 
+    wind="-0.133477" 
+    wind_speed="-8.0087" 
     wind_speed_sin="3" 
     wind_speed_sin_t="10" >
     <lua_globals>
