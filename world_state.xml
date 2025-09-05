@@ -55,9 +55,9 @@
     rain_target="1" 
     session_stat_file="??STA/sessions/20250902-230240" 
     sky_sunset_alpha_target="1" 
-    time="0.165429" 
+    time="0.212087" 
     time_dt="1" 
-    time_total="31.9617" 
+    time_total="32.0086" 
     trick_kill_gold_multiplier="2" 
     twitch_has_been_active_during_this_run="0" 
     wind="-0.133477" 
@@ -258,6 +258,9 @@
       </string>
       <string>
         PERK_PICKED_PROTECTION_FIRE
+      </string>
+      <string>
+        new_kill_boss_dragon
       </string>
     </flags>
     <changed_materials>

@@ -1,4 +1,4 @@
-<Stats deaths="0" kills="572" player_kills="1" player_projectile_count="0" >
+<Stats deaths="0" kills="573" player_kills="1" player_projectile_count="0" >
   <death_map>
   </death_map>
   <kill_map>
@@ -27,6 +27,8 @@
     <E key="blob" value="5" >
     </E>
     <E key="bloom" value="1" >
+    </E>
+    <E key="boss_dragon" value="1" >
     </E>
     <E key="drone_lasership" value="12" >
     </E>
